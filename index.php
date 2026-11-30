@@ -41,38 +41,5 @@ while (($row = fgetcsv($file, 0, ',')) !== false) {
 
 
 fclose($file);
-
-echo "<table border='1'>";
-
-echo "<tr>";
-for ($i = 0; $i < count($intestazioni); $i++) {
-    echo "<th>" . $intestazioni[$i] . "</th>";
-}
-echo "</tr>";
-
-
-for ($i = 0; $i < count($data); $i++) {
-    echo "<tr>";
-    echo "<td>" . $data[$i]['#'] . "</td>";
-    echo "<td>" . $data[$i]['Name'] . "</td>";
-    echo "<td>" . $data[$i]['Type 1'] . "</td>";
-    echo "<td>" . $data[$i]['Type 2'] . "</td>";
-    echo "<td>" . $data[$i]['Total'] . "</td>";
-    echo "<td>" . $data[$i]['HP'] . "</td>";
-    echo "<td>" . $data[$i]['Attack'] . "</td>";
-    echo "<td>" . $data[$i]['Defense'] . "</td>";
-    echo "<td>" . $data[$i]['Sp. Atk'] . "</td>";
-    echo "<td>" . $data[$i]['Sp. Def'] . "</td>";
-    echo "<td>" . $data[$i]['Speed'] . "</td>";
-    echo "<td>" . $data[$i]['Generation'] . "</td>";
-    
-    if ($data[$i]['Legendary'] == true) {
-        echo "<td>True</td>";
-    } else {
-        echo "<td>False</td>";
-    }
-    echo "</tr>";
-}
-
-echo "</table>";
+var_dump($data);
 ?>
